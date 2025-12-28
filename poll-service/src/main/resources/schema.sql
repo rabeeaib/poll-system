@@ -1,0 +1,15 @@
+CREATE TABLE IF NOT EXISTS poll_questions (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    question_title VARCHAR(255) NOT NULL,
+    option1 VARCHAR(255) NOT NULL,
+    option2 VARCHAR(255) NOT NULL,
+    option3 VARCHAR(255) NOT NULL,
+    option4 VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS user_answers (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    user_id BIGINT NOT NULL,
+    question_id BIGINT NOT NULL,
+    selected_option INT NOT NULL
+);
